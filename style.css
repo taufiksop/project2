@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: linear-gradient(to right, #8338ec, #8ecae6);
+    --background: #FFFFFF;
+    --box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    --transform: translate(-50%, -50%);
+    --transition: 1s 0.7s ease-in-out;
+    --moy: #f0f0f0;
+
+
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #8338ec, #8ecae6);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
